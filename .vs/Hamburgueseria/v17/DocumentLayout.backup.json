@@ -1,9 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\PLANET-PC\\Documents\\jairo\\Practica\\Hamburgueseria\\",
+  "WorkspaceRootPath": "C:\\Users\\JAIRO\\Desktop\\Prueba-de-repository\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5139F164-549A-4BDD-BC2A-4233762D7997}|CpHambur\\CpHambur.csproj|c:\\users\\planet-pc\\documents\\jairo\\practica\\hamburgueseria\\cphambur\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{C2A132AF-533E-472E-9737-32ACE58B3684}|CadHambur\\CadHambur.csproj|c:\\users\\jairo\\desktop\\prueba-de-repository\\cadhambur\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A132AF-533E-472E-9737-32ACE58B3684}|CadHambur\\CadHambur.csproj|solutionrelative:cadhambur\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5139F164-549A-4BDD-BC2A-4233762D7997}|CpHambur\\CpHambur.csproj|c:\\users\\jairo\\desktop\\prueba-de-repository\\cphambur\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{5139F164-549A-4BDD-BC2A-4233762D7997}|CpHambur\\CpHambur.csproj|solutionrelative:cphambur\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -19,10 +23,23 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\JAIRO\\Desktop\\Prueba-de-repository\\CadHambur\\Class1.cs",
+              "RelativeDocumentMoniker": "CadHambur\\Class1.cs",
+              "ToolTip": "C:\\Users\\JAIRO\\Desktop\\Prueba-de-repository\\CadHambur\\Class1.cs",
+              "RelativeToolTip": "CadHambur\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T15:56:43.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\PLANET-PC\\Documents\\jairo\\Practica\\Hamburgueseria\\CpHambur\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\JAIRO\\Desktop\\Prueba-de-repository\\CpHambur\\Form1.cs",
               "RelativeDocumentMoniker": "CpHambur\\Form1.cs",
-              "ToolTip": "C:\\Users\\PLANET-PC\\Documents\\jairo\\Practica\\Hamburgueseria\\CpHambur\\Form1.cs [Dise\u00F1o]",
+              "ToolTip": "C:\\Users\\JAIRO\\Desktop\\Prueba-de-repository\\CpHambur\\Form1.cs [Dise\u00F1o]",
               "RelativeToolTip": "CpHambur\\Form1.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-20T15:44:09.223Z",

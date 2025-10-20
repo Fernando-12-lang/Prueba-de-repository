@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.13.35828.75 d17.13
+VisualStudioVersion = 17.13.35828.75
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CpHambur", "CpHambur\CpHambur.csproj", "{5139F164-549A-4BDD-BC2A-4233762D7997}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CadHambur", "CadHambur\CadHambur.csproj", "{C2A132AF-533E-472E-9737-32ACE58B3684}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{5139F164-549A-4BDD-BC2A-4233762D7997}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5139F164-549A-4BDD-BC2A-4233762D7997}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5139F164-549A-4BDD-BC2A-4233762D7997}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2A132AF-533E-472E-9737-32ACE58B3684}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2A132AF-533E-472E-9737-32ACE58B3684}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2A132AF-533E-472E-9737-32ACE58B3684}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2A132AF-533E-472E-9737-32ACE58B3684}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
